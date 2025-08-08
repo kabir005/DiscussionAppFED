@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Discussion App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">Discussion Portal</div>
+<div class="flex-topbar">
+  <button onclick="showQuestionForm()">New Question form</button>
+  <input type="text" placeholder="search questions...">
+</div>
+
+
+<div class="container">
+  <div class="left-pane" id="questionList"></div>
+
+  <div class="right-pane">
+    <div id="questionFormBox">
+      <h2>Ask a Question</h2>
+      <form id="questionForm">
+        <input type="text" id="title" placeholder="Title" required><br>
+        <textarea id="question" placeholder="Question" required></textarea><br>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+    <div id="questionDisplayBox" style="display: none;">
+      <h2 id="showTitle"></h2>
+      <p id="showQuestion"></p>
+      <button id="resolveBtn">Resolve</button>
+
+      <h3>Responses</h3>
+      <div id="responseList"></div>
+
+      <h3>Post a Response</h3>
+      <form id="responseForm">
+        <input type="text" id="name" placeholder="Name" required><br>
+        <textarea id="comment" placeholder="Comment" required></textarea><br>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
